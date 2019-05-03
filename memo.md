@@ -13,5 +13,5 @@ Welcome to the Cy_birthdaycard_VBA wiki!
    Worksheets("sheets_1").Range("A2:D2" & LastRow1).copy
     
 
-    Worksheets("sheets_2").Range("A" & LastRow2).Offset(1, 0).PasteSpecial Paste:=xlPasteValues, Operation:=xlNone, SkipBlanks _
+   Worksheets("sheets_2").Range("A" & LastRow2).Offset(1, 0).PasteSpecial Paste:=xlPasteValues, Operation:=xlNone, SkipBlanks _
      :=False, Transpose:=False
