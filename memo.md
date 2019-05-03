@@ -1,4 +1,4 @@
-Welcome to the Cy_birthdaycard_VBA wiki!
+Cy_birthdaycard_VBA
 
 
 'sheets_1からSheets_2の最終行にデータ貼付
